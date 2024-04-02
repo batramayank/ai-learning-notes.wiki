@@ -1,11 +1,11 @@
 # Free AI Courses
 
 ## 𝗕𝗲𝗴𝗶𝗻𝗻𝗲𝗿
-𝟭. Introduction to AI - IBM: https://lnkd.in/gwRxFCGH
-𝟮. AI Introduction by Harvard: https://lnkd.in/gkUZeGGm
-𝟯. Intro to Generative AI: https://lnkd.in/gZ-EPTXp
-𝟰. Prompt Engineering Intro: https://lnkd.in/gS5dgf4G
-𝟱. Google's Ethical AI: https://lnkd.in/gZ-EPTXp
+* 𝟭. Introduction to AI - IBM: https://lnkd.in/gwRxFCGH
+* 𝟮. AI Introduction by Harvard: https://lnkd.in/gkUZeGGm
+* 𝟯. Intro to Generative AI: https://lnkd.in/gZ-EPTXp
+* 𝟰. Prompt Engineering Intro: https://lnkd.in/gS5dgf4G
+* 𝟱. Google's Ethical AI: https://lnkd.in/gZ-EPTXp
 
 ## 𝗜𝗻𝘁𝗲𝗿𝗺𝗲𝗱𝗶𝗮𝘁𝗲
 𝟲. Harvard Data Science & ML: https://lnkd.in/gj_AT7ti

@@ -4,11 +4,11 @@ Whisper V3 (open source) - https://huggingface.co/openai/whisper-large-v3
 
 ### Large Language Model (LLM)
 
-**Mistral 7B**
+**Mistral 7B** - https://huggingface.co/mistralai/Mistral-7B-v0.1
 
 **Zephyr 7B** - fine-tuned version of Mistral 7B
 
 ### Text to Speech
 
-**Style TTS2**
+**Style TTS2** - opensource
 

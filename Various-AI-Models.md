@@ -10,6 +10,10 @@ Whisper V3 (open source) - https://huggingface.co/openai/whisper-large-v3
 
 **Gorilla** - LLM to generate actions like code & API calls  https://gorilla.cs.berkeley.edu/index.html
 
+**GPT**
+
+> GPT 4
+
 **Gemini**
 > Genimi Pro
 

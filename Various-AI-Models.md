@@ -8,7 +8,17 @@ Whisper V3 (open source) - https://huggingface.co/openai/whisper-large-v3
 
 **Zephyr 7B** - fine-tuned version of Mistral 7B
 
-**Gorilla**
+**Gorilla** - LLM to generate actions like code & API calls  https://gorilla.cs.berkeley.edu/index.html
+
+**Gemini**
+> Genimi Pro
+
+**Claude** - multimodal model, capable of processing and analyzing both text and image data
+> Claude Opus
+
+> Claude Sonnet
+
+> Claude Haiku
 
 ### Text to Speech
 
